@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-12-31T19:37:42.599606+00:00",
+  "run_date": "2026-12-31",
+  "pipeline_version": "v2.0",
+  "universe": [
+    "HDFCBANK.NS",
+    "INFY.NS",
+    "RELIANCE.NS",
+    "HINDUNILVR.NS",
+    "TCS.NS"
+  ],
+  "status": "ok",
+  "errors": [
+    "Failed tickers: ['RELIANCE.NS']"
+  ],
+  "sentiment_views": {
+    "HDFCBANK.NS": {
+      "overall_label": "Neutral",
+      "overall_score": 0.0902,
+      "confidence": 0.1151,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "risk_flag": false
+    },
+    "INFY.NS": {
+      "overall_label": "Neutral",
+      "overall_score": 0.0,
+      "confidence": 0.0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "risk_flag": false
+    },
+    "HINDUNILVR.NS": {
+      "overall_label": "Neutral",
+      "overall_score": 0.0,
+      "confidence": 0.0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "risk_flag": false
+    },
+    "TCS.NS": {
+      "overall_label": "Neutral",
+      "overall_score": 0.0,
+      "confidence": 0.0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "risk_flag": false
+    }
+  },
+  "optimal_weights": {
+    "HDFCBANK.NS": 0.283441,
+    "INFY.NS": 0.3,
+    "HINDUNILVR.NS": 0.116559,
+    "TCS.NS": 0.3
+  },
+  "portfolio_analytics": {
+    "expected_annual_return": -0.190078,
+    "annual_volatility": 0.218882,
+    "sharpe_ratio": -1.1882
+  }
+}
